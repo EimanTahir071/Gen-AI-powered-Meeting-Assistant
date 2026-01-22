@@ -1,1 +1,1 @@
-# Gen-AI-powered-Meeting-Assistant
+# Gen AI powered Meeting Assistant
